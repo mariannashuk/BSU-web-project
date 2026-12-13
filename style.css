@@ -1,0 +1,49 @@
+  body {
+            background-color: #152238;
+            overflow: hidden;
+            font-family: Montserrat;
+             display: flex;
+    flex-direction: column;
+    align-items: center;   
+        }
+
+        h1 {
+            text-align: center;
+            color: white;
+        }
+ .snow {
+    position: fixed;
+    top: -40px;                /* старт чуть выше экрана, чтобы не «вываливались» из ниоткуда */
+    font-size: 1.5rem;
+    pointer-events: none;      /* не мешают кликам */
+    user-select: none;
+    will-change: transform;    /* подсказка браузеру для плавности */
+    animation: snowfall linear infinite;
+}
+
+@keyframes snowfall {
+    0% {
+        transform: translateY(-10vh) translateX(0) rotate(0deg);
+        opacity: 0;
+    }
+    10% {
+        opacity: 1;    
+    }
+    90% {
+        opacity: 1;
+    }
+    100% {
+        transform: translateY(110vh) translateX(30px) rotate(180deg);
+        opacity: 0;       
+    }
+}
+
+.snow:nth-child(1) { left: 0%;  animation-duration: 6s;  animation-delay: 0s;   font-size: 1.2rem; }
+.snow:nth-child(2) { left: 5%; animation-duration: 9s; animation-delay: 2s;   font-size: 1.8rem; }
+.snow:nth-child(3) { left: 15%; animation-duration: 5s;  animation-delay: 4s;   font-size: 1.4rem; }
+.snow:nth-child(4) { left: 25%; animation-duration: 8s; animation-delay: 1s;   font-size: 2rem;   }
+.snow:nth-child(5) { left: 35%; animation-duration: 10s; animation-delay: 3s;   font-size: 1.3rem; }
+.snow:nth-child(6) { left: 45%; animation-duration: 7s; animation-delay: 5s;   font-size: 1.6rem; }
+.snow:nth-child(7) { left: 55%; animation-duration: 11s; animation-delay: 0.5s; font-size: 1.1rem; }
+.snow:nth-child(8) { left: 85%; animation-duration: 6s;  animation-delay: 2.5s; font-size: 1.9rem; }
+.snow:nth-child(9) { left: 95%; animation-duration: 9s; animation-delay: 4.5s; font-size: 1.5rem; }
